@@ -2,3 +2,4 @@ This is Student Information File.
 [][D1,Venshi Patel, MBA, 9.12],
 [],[D[D2, Utsav, MBA, 6.32[D[D[D[D[D[D[D[D[D[D[D Desai[C[C[C, MBA, 6.05]
 This is student information file.
+There is a bug in student info file.
